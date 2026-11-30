@@ -4,15 +4,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akif Rifki Litardo | Main Page</title>
-    <link rel="stylesheet" href="./style.css">
+    <meta name="theme-color" content="#080a12">
+    <title>Akif Rifki Litardo | Personal Documents</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="background-grid" aria-hidden="true"></div>
+
+    <svg class="lightning-overlay" viewBox="0 0 1440 900"
+         preserveAspectRatio="none" aria-hidden="true">
+        <g class="bolt-group bolt-cyan">
+            <path class="bolt" d="M930 -20 L865 85 L920 126 L830 220 L876 258 L752 365 L802 407 L642 550 L690 594 L558 760" />
+            <path class="bolt branch" d="M830 220 L731 216 L690 275 L610 293" />
+            <path class="bolt branch" d="M752 365 L855 348 L909 398 L1015 410" />
+            <path class="bolt branch" d="M642 550 L555 530 L510 580 L432 594" />
+        </g>
+        <g class="bolt-group bolt-pink">
+            <path class="bolt" d="M280 -20 L340 83 L292 126 L385 225 L346 270 L470 378 L424 423 L560 552 L510 600 L650 760" />
+            <path class="bolt branch" d="M385 225 L485 217 L528 270 L608 286" />
+            <path class="bolt branch" d="M470 378 L370 360 L318 410 L220 421" />
+        </g>
+    </svg>
+
+    <div class="power-flash" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
 
     <main class="container">
-
         <header class="header">
-            <p class="subtitle">PERSONAL DOCUMENTS</p>
+            <a
+                href="https://shadowwzeyy-ctrl.github.io/allmainpagekel3/"
+                class="logo"
+                aria-label="Kembali ke halaman utama grup"
+            >AK<span>//</span></a>
+
+            <div class="header-actions">
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    <span>PROFILE PORTAL / ONLINE</span>
+                </div>
+
+                <a
+                    href="https://shadowwzeyy-ctrl.github.io/allmainpagekel3/"
+                    class="back-button"
+                >
+                    <span>←</span> BACK TO MAIN PAGE
+                </a>
+            </div>
+        </header>
+
+        <section class="profile-header">
+            <p class="eyebrow"><span>◆</span> PERSONAL DOCUMENTS / 2026</p>
 
             <h1>AKIF RIFKI <span>LITARDO.</span></h1>
 
@@ -21,51 +62,67 @@
                 Bandung, Indonesia.
                 Access my profile and documents below.
             </p>
-        </header>
 
-        <section class="menu">
-
-            <a href="https://shadowwzeyy-ctrl.github.io/akifcv/"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="menu-button">
-
-                <span class="number">01</span>
-                <span class="button-text">CV WEBSITE</span>
-                <span class="arrow">↗</span>
-
-            </a>
-
-            <a href="https://canva.link/em23r7rpxml37nf"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="menu-button">
-
-                <span class="number">02</span>
-                <span class="button-text">CV PPT</span>
-                <span class="arrow">↗</span>
-
-            </a>
-
-            <a href="https://ap.wps.com/cms/docs/d/cbPaebqaWJ0NxoXQ?sa=601.1074&refer=copylink"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="menu-button">
-
-                <span class="number">03</span>
-                <span class="button-text">SURAT LAMARAN PEKERJAAN</span>
-                <span class="arrow">↗</span>
-
-            </a>
-
+            <div class="profile-meta">
+                <span><i></i> DOCUMENT ACCESS</span>
+                <span>3 FILES AVAILABLE</span>
+            </div>
         </section>
 
-        <footer>
+        <section class="documents" aria-labelledby="documents-title">
+            <div class="section-heading">
+                <div>
+                    <p class="section-kicker">01 / SELECT A FILE</p>
+                    <h2 id="documents-title">DOCUMENT <span>ARCHIVE</span></h2>
+                </div>
+                <span class="archive-id">AK-2026</span>
+            </div>
+
+            <nav class="menu" aria-label="Personal documents">
+
+                <a
+                    href="https://ap.wps.com/cms/docs/d/cbPaebqaWJ0NxoXQ?sa=601.1074&amp;refer=copylink"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="menu-button"
+                >
+                    <span class="number">01</span>
+                    <span class="button-text">SURAT LAMARAN PEKERJAAN</span>
+                    <span class="file-type">DOC</span>
+                    <span class="arrow">↗</span>
+                </a>
+
+                <a
+                    href="https://shadowwzeyy-ctrl.github.io/akifcv/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="menu-button"
+                >
+                    <span class="number">02</span>
+                    <span class="button-text">CV WEBSITE</span>
+                    <span class="file-type">WEB</span>
+                    <span class="arrow">↗</span>
+                </a>
+
+                <a
+                    href="https://canva.link/em23r7rpxml37nf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="menu-button"
+                >
+                    <span class="number">03</span>
+                    <span class="button-text">CV PPT</span>
+                    <span class="file-type">PPT</span>
+                    <span class="arrow">↗</span>
+                </a>
+
+            </nav>
+        </section>
+
+        <footer class="footer">
             <p>© 2026 AKIF RIFKI LITARDO</p>
-            <p>PERSONAL PAGE <span>•</span> ALL RIGHTS RESERVED</p>
+            <p>PERSONAL PAGE <span>◆</span> ALL RIGHTS RESERVED</p>
         </footer>
-
     </main>
-
 </body>
 </html>
